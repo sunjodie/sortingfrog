@@ -1,0 +1,201 @@
+﻿id,word,correct_category,accepted_categories,sentence,explanation,difficulty,word_family,trap_type,hint,common_wrong,why_wrong,repair_test
+001,decision,Noun,Noun,His decision surprised everyone.,Decision names an idea or result.,1,decide,suffix,Does it name an idea or result?,Verb,It looks related to the action decide,Ask: does this name an idea/result or show an action?
+002,decide,Verb,Verb,They decide after lunch.,Decide is an action or mental process.,1,decide,suffix,Can someone do this action?,Noun,It looks like the noun decision,Ask: can a person do this?
+003,care,Noun,Noun,The plant needs care.,Care names help or attention given to something.,1,care,word-family,Does it name something needed?,Verb,The same spelling can be a verb elsewhere,Ask: what does the plant need?
+004,careful,Adjective,Adjective,Be careful with the glass.,Careful describes the person being told what to do.,1,care,suffix,Look for what it describes.,Adverb,It is close to carefully,Ask: is it describing a person or telling how an action happened?
+005,carefully,Adverb,Adverb,She carried the glass carefully.,Carefully tells how she carried it.,1,care,suffix,Look at the verb and ask how.,Adjective,It looks like careful,Ask: how did she carry it?
+006,quick,Adjective,Adjective,He gave a quick reply.,Quick describes the noun reply.,1,quick,suffix,Look for the noun after it.,Adverb,It is close to quickly,Ask: what kind of reply?
+007,quickly,Adverb,Adverb,She replied quickly.,Quickly tells how she replied.,1,quick,suffix,Look at the verb and ask how.,Adjective,It is close to quick,Ask: how did she reply?
+008,happiness,Noun,Noun,Her happiness was obvious.,Happiness names a feeling or idea.,1,happy,suffix,Does it name a feeling?,Adjective,It looks related to happy,Ask: feeling/idea or description?
+009,happy,Adjective,Adjective,The happy team celebrated.,Happy describes the noun team.,1,happy,suffix,Look for the noun it describes.,Noun,It is related to happiness,Ask: what kind of team?
+010,success,Noun,Noun,Success takes practice.,Success names an idea or result.,1,success,suffix,Does it name a result?,Verb,It is related to succeed,Ask: is this a result or an action?
+011,successful,Adjective,Adjective,The successful plan worked.,Successful describes the noun plan.,1,success,suffix,Look for the noun after it.,Adverb,It is close to successfully,Ask: what kind of plan?
+012,successfully,Adverb,Adverb,They completed it successfully.,Successfully tells how the action was completed.,1,success,suffix,Look at the verb and ask how.,Adjective,It is close to successful,Ask: how did they complete it?
+013,decisive,Adjective,Adjective,She gave a decisive answer.,Decisive describes the noun answer.,2,decide,suffix,Look for the noun after it.,Adverb,It is close to decisively,Ask: what kind of answer?
+014,decisively,Adverb,Adverb,He spoke decisively.,Decisively tells how he spoke.,2,decide,suffix,Look at the verb and ask how.,Adjective,It is close to decisive,Ask: how did he speak?
+015,careless,Adjective,Adjective,A careless mistake cost marks.,Careless describes the noun mistake.,2,care,suffix,Look for the noun after it.,Adverb,It is close to carelessly,Ask: what kind of mistake?
+016,succeed,Verb,Verb,You can succeed with practice.,Succeed is a verb because someone can succeed.,2,success,word-family,Can someone do this?,Noun,It is related to success,Ask: can a person do this?
+017,friendly,Adjective,Adjective,He gave me a friendly smile.,Friendly describes the noun smile; -ly does not always mean adverb.,2,friend,ly-trap,Look for the noun after it.,Adverb,Students see -ly and assume adverb,Ask: what kind of smile?
+018,lovely,Adjective,Adjective,It was a lovely evening.,Lovely describes the noun evening; -ly does not always mean adverb.,2,love,ly-trap,Look for the noun after it.,Adverb,Students see -ly and assume adverb,Ask: what kind of evening?
+019,anxiety,Noun,Noun,Anxiety can affect sleep.,Anxiety names a feeling or idea.,2,anxious,suffix,Does it name a feeling?,Adjective,It is related to anxious,Ask: feeling/idea or description?
+020,anxious,Adjective,Adjective,The anxious student waited.,Anxious describes the noun student.,2,anxious,suffix,Look for the noun after it.,Noun,It is related to anxiety,Ask: what kind of student?
+021,anxiously,Adverb,Adverb,He waited anxiously.,Anxiously tells how he waited.,2,anxious,suffix,Look at the verb and ask how.,Adjective,It is close to anxious,Ask: how did he wait?
+022,fast,Adjective,Adjective,The fast runner won the race.,Fast describes the noun runner.,2,fast,exam,Look for the noun after it.,Adverb,Students may remember runs fast,Ask: what kind of runner?
+023,fast,Adverb,Adverb,The runner moved fast.,Fast tells how the runner moved.,2,fast,exam,Look at the verb and ask how.,Adjective,Students may remember fast runner,Ask: how did the runner move?
+024,hard,Adjective,Adjective,The hard question took time.,Hard describes the noun question.,2,hard,exam,Look for the noun after it.,Adverb,Students may remember worked hard,Ask: what kind of question?
+025,hard,Adverb,Adverb,He worked hard after school.,Hard tells how he worked.,2,hard,exam,Look at the verb and ask how.,Adjective,Students may remember hard question,Ask: how did he work?
+026,clean,Verb,Verb,Please clean your desk.,Clean is an action in this sentence.,2,clean,exam,Can someone do this action?,Adjective,Students may remember clean towel,Ask: can someone do this?
+027,clean,Adjective,Adjective,Use a clean towel.,Clean describes the noun towel.,2,clean,exam,Look for the noun after it.,Verb,Students may remember clean your desk,Ask: what kind of towel?
+028,light,Noun,Noun,The light was too bright.,Light names a thing in this sentence.,3,light,exam,Look at the sentence job.,Verb,Students may remember Light the candle,Ask: is this naming a thing?
+029,light,Verb,Verb,Light the candle carefully.,Light is an action in this sentence.,3,light,exam,Can someone do this action?,Noun,Students may remember the light,Ask: can someone do this?
+030,light,Adjective,Adjective,She carried a light bag.,Light describes the noun bag.,3,light,exam,Look for the noun after it.,Noun,Students may remember light as a thing,Ask: what kind of bag?
+031,record,Verb,Verb,They record the podcast after school.,Record is an action in this sentence.,3,record,exam,Can someone do this action?,Noun,Students may notice the noun record,Ask: can someone do this?
+032,record,Noun,Noun,The record was broken yesterday.,Record names a thing or result in this sentence.,3,record,exam,Does it name a thing or result?,Verb,Students may notice the verb record,Ask: is this naming a thing/result?
+033,daily,Adjective,Adjective,A daily habit helps.,Daily describes the noun habit.,3,day,exam,Look for the noun after it.,Adverb,Students may remember practises daily,Ask: what kind of habit?
+034,daily,Adverb,Adverb,She practises daily.,Daily tells how often she practises.,3,day,exam,Ask how often.,Adjective,Students may remember daily habit,Ask: how often does she practise?
+035,persuade,Verb,Verb,They persuade voters with evidence.,Persuade is an action.,3,persuade,exam,Can someone do this?,Noun,It looks related to persuasion,Ask: can someone do this?
+036,persuasion,Noun,Noun,Persuasion takes skill.,Persuasion names an idea or process.,3,persuade,exam,Does it name a process?,Verb,It sounds like the action persuade,Ask: is this a process/idea or an action?
+037,persuasive,Adjective,Adjective,Her persuasive speech worked.,Persuasive describes the noun speech.,3,persuade,exam,Look for the noun after it.,Adverb,It is close to persuasively,Ask: what kind of speech?
+038,persuasively,Adverb,Adverb,She argued persuasively.,Persuasively tells how she argued.,3,persuade,exam,Look at the verb and ask how.,Adjective,It is close to persuasive,Ask: how did she argue?
+039,present,Noun,Noun,The present is on the table.,Present names a thing in this sentence.,3,present,exam,Does it name a thing?,Verb,Students may think of presenting,Ask: is this naming a thing?
+040,present,Verb,Verb,Present your idea clearly.,Present is an action in this sentence.,3,present,exam,Can someone do this action?,Noun,Students may think of a gift,Ask: can someone do this?
+041,present,Adjective,Adjective,The present moment matters.,Present describes the noun moment.,3,present,exam,Look for the noun after it.,Noun,Students may think of a gift,Ask: what kind of moment?
+042,object,Noun,Noun,The object is heavy.,Object names a thing in this sentence.,3,object,exam,Does it name a thing?,Verb,Students may remember I object,Ask: is this naming a thing?
+043,object,Verb,Verb,I object to that idea.,Object is an action or response in this sentence.,3,object,exam,Can someone do this action?,Noun,Students may remember object as a thing,Ask: can someone do this?
+044,close,Verb,Verb,Close the door quietly.,Close is an action in this sentence.,3,close,exam,Can someone do this action?,Adjective,Students may think of a close match,Ask: can someone do this?
+045,close,Adjective,Adjective,It was a close match.,Close describes the noun match.,3,close,exam,Look for the noun after it.,Verb,Students may think of the action close,Ask: what kind of match?
+046,close,Adverb,Adverb,The players stood close together.,Close tells where/how near the players stood.,3,close,exam,Ask where the action happens.,Adjective,Students may think of close as describing,Ask: where did they stand?
+047,right,Noun,Noun,You have the right to speak.,Right names an entitlement in this sentence.,3,right,exam,Does it name a thing or idea?,Adjective,Students may remember right answer,Ask: what does the person have?
+048,right,Adjective,Adjective,The right answer was short.,Right describes the noun answer.,3,right,exam,Look for the noun after it.,Noun,Students may remember a right,Ask: what kind of answer?
+049,right,Adverb,Adverb,Turn right at the gate.,Right tells which direction to turn.,3,right,exam,Ask where or which direction.,Adjective,Students may remember right answer,Ask: which direction?
+050,well,Noun,Noun,The well is deep.,Well names a thing in this sentence.,3,well,exam,Does it name a thing?,Adverb,Students may remember writes well,Ask: is this naming a thing?
+051,well,Adverb,Adverb,She writes well.,Well tells how she writes.,3,well,exam,Look at the verb and ask how.,Adjective,Students may remember feel well,Ask: how does she write?
+052,beauty,Noun,Noun,Her beauty was striking.,Beauty names a quality or idea.,1,beauty,suffix,Does it name a quality?,Adjective,It looks related to beautiful,Ask: is this naming a quality?
+053,beautiful,Adjective,Adjective,She wore a beautiful dress.,Beautiful describes the noun dress.,1,beauty,suffix,Look for the noun after it.,Adverb,It is close to beautifully,Ask: what kind of dress?
+054,beautifully,Adverb,Adverb,She sang beautifully.,Beautifully tells how she sang.,1,beauty,suffix,Look at the verb and ask how.,Adjective,It is close to beautiful,Ask: how did she sing?
+055,strength,Noun,Noun,Strength comes from training.,Strength names a quality or idea.,1,strong,suffix,Does it name a quality?,Adjective,It looks related to strong,Ask: is this naming a quality?
+056,strong,Adjective,Adjective,The strong wind broke the branch.,Strong describes the noun wind.,1,strong,suffix,Look for the noun after it.,Adverb,It is close to strongly,Ask: what kind of wind?
+057,strongly,Adverb,Adverb,She strongly disagreed.,Strongly tells how she disagreed.,1,strong,suffix,Look at the verb and ask how.,Adjective,It is close to strong,Ask: how did she disagree?
+058,strengthen,Verb,Verb,Exercise will strengthen your muscles.,Strengthen is an action that can be done.,1,strong,word-family,Can someone do this action?,Noun,It looks related to strength,Ask: can someone do this?
+059,difference,Noun,Noun,The difference is clear.,Difference names an idea or concept.,1,different,suffix,Does it name an idea?,Adjective,It looks related to different,Ask: is this an idea or a description?
+060,different,Adjective,Adjective,They chose different colours.,Different describes the noun colours.,1,different,suffix,Look for the noun after it.,Adverb,It is close to differently,Ask: what kind of colours?
+061,differently,Adverb,Adverb,They acted differently today.,Differently tells how they acted.,1,different,suffix,Look at the verb and ask how.,Adjective,It is close to different,Ask: how did they act?
+062,differ,Verb,Verb,The twins differ in personality.,Differ is an action or state.,1,different,word-family,Can two things differ?,Noun,It is related to difference,Ask: what do the twins do?
+063,importance,Noun,Noun,The importance of sleep is real.,Importance names a concept.,1,important,suffix,Does it name a concept?,Adjective,It is related to important,Ask: concept or description?
+064,important,Adjective,Adjective,This is an important rule.,Important describes the noun rule.,1,important,suffix,Look for the noun after it.,Adverb,It is close to importantly,Ask: what kind of rule?
+065,importantly,Adverb,Adverb,Importantly you must read the question.,Importantly tells how something matters.,1,important,suffix,Does it modify a whole idea?,Adjective,It is close to important,Ask: does it tell about the whole sentence?
+066,patience,Noun,Noun,Patience is a good quality.,Patience names a quality.,1,patient,suffix,Does it name a quality?,Adjective,It is related to patient,Ask: quality or description?
+067,patient,Adjective,Adjective,The patient teacher waited.,Patient describes the noun teacher.,1,patient,suffix,Look for the noun after it.,Adverb,It is close to patiently,Ask: what kind of teacher?
+068,patiently,Adverb,Adverb,She waited patiently.,Patiently tells how she waited.,1,patient,suffix,Look at the verb and ask how.,Adjective,It is close to patient,Ask: how did she wait?
+069,confidence,Noun,Noun,Confidence grows with practice.,Confidence names a feeling or quality.,1,confident,suffix,Does it name a feeling?,Adjective,It is related to confident,Ask: feeling or description?
+070,confident,Adjective,Adjective,She is a confident speaker.,Confident describes the noun speaker.,1,confident,suffix,Look for the noun after it.,Adverb,It is close to confidently,Ask: what kind of speaker?
+071,confidently,Adverb,Adverb,He answered confidently.,Confidently tells how he answered.,1,confident,suffix,Look at the verb and ask how.,Adjective,It is close to confident,Ask: how did he answer?
+072,kindness,Noun,Noun,Kindness costs nothing.,Kindness names a quality.,1,kind,suffix,Does it name a quality?,Adjective,It is related to kind,Ask: quality or description?
+073,kind,Adjective,Adjective,She gave a kind reply.,Kind describes the noun reply.,1,kind,suffix,Look for the noun after it.,Adverb,It is close to kindly,Ask: what kind of reply?
+074,kindly,Adverb,Adverb,She spoke kindly to him.,Kindly tells how she spoke.,1,kind,suffix,Look at the verb and ask how.,Adjective,It is close to kind,Ask: how did she speak?
+075,silence,Noun,Noun,Silence filled the room.,Silence names a state or thing.,1,silent,suffix,Does it name a state?,Adjective,It is related to silent,Ask: state or description?
+076,silent,Adjective,Adjective,The silent audience waited.,Silent describes the noun audience.,1,silent,suffix,Look for the noun after it.,Adverb,It is close to silently,Ask: what kind of audience?
+077,silently,Adverb,Adverb,They crept silently.,Silently tells how they crept.,1,silent,suffix,Look at the verb and ask how.,Adjective,It is close to silent,Ask: how did they creep?
+078,darkness,Noun,Noun,Darkness covered the forest.,Darkness names a state.,1,dark,suffix,Does it name a state?,Adjective,It is related to dark,Ask: state or description?
+079,dark,Adjective,Adjective,The dark sky worried them.,Dark describes the noun sky.,1,dark,suffix,Look for the noun after it.,Adverb,It is often confused with darkly,Ask: what kind of sky?
+080,brightness,Noun,Noun,The brightness hurt my eyes.,Brightness names a quality.,1,bright,suffix,Does it name a quality?,Adjective,It is related to bright,Ask: quality or description?
+081,bright,Adjective,Adjective,The bright sun felt warm.,Bright describes the noun sun.,1,bright,suffix,Look for the noun after it.,Adverb,It is close to brightly,Ask: what kind of sun?
+082,brightly,Adverb,Adverb,The stars shone brightly.,Brightly tells how the stars shone.,1,bright,suffix,Look at the verb and ask how.,Adjective,It is close to bright,Ask: how did the stars shine?
+083,sadness,Noun,Noun,Sadness is part of life.,Sadness names a feeling.,1,sad,suffix,Does it name a feeling?,Adjective,It is related to sad,Ask: feeling or description?
+084,sad,Adjective,Adjective,The sad child cried.,Sad describes the noun child.,1,sad,suffix,Look for the noun after it.,Adverb,It is close to sadly,Ask: what kind of child?
+085,sadly,Adverb,Adverb,He looked sadly at the photo.,Sadly tells how he looked.,1,sad,suffix,Look at the verb and ask how.,Adjective,It is close to sad,Ask: how did he look?
+086,weakness,Noun,Noun,Weakness can be improved.,Weakness names a quality.,1,weak,suffix,Does it name a quality?,Adjective,It is related to weak,Ask: quality or description?
+087,weak,Adjective,Adjective,The weak signal faded.,Weak describes the noun signal.,1,weak,suffix,Look for the noun after it.,Adverb,It is close to weakly,Ask: what kind of signal?
+088,weaken,Verb,Verb,The storm will weaken soon.,Weaken is an action or process.,1,weak,word-family,Can something weaken?,Noun,It is related to weakness,Ask: what will the storm do?
+089,softness,Noun,Noun,The softness of the bed helped.,Softness names a quality.,1,soft,suffix,Does it name a quality?,Adjective,It is related to soft,Ask: quality or description?
+090,soft,Adjective,Adjective,A soft blanket kept her warm.,Soft describes the noun blanket.,1,soft,suffix,Look for the noun after it.,Adverb,It is close to softly,Ask: what kind of blanket?
+091,softly,Adverb,Adverb,She spoke softly.,Softly tells how she spoke.,1,soft,suffix,Look at the verb and ask how.,Adjective,It is close to soft,Ask: how did she speak?
+092,costly,Adjective,Adjective,That was a costly mistake.,Costly describes the noun mistake; -ly does not always mean adverb.,2,cost,ly-trap,Look for the noun after it.,Adverb,Students see -ly and assume adverb,Ask: what kind of mistake?
+093,deadly,Adjective,Adjective,A deadly virus spread quickly.,Deadly describes the noun virus.,2,death,ly-trap,Look for the noun after it.,Adverb,Students see -ly and assume adverb,Ask: what kind of virus?
+094,lively,Adjective,Adjective,The lively music made everyone dance.,Lively describes the noun music.,2,life,ly-trap,Look for the noun after it.,Adverb,Students see -ly and assume adverb,Ask: what kind of music?
+095,lonely,Adjective,Adjective,He felt lonely in the new school.,Lonely describes how he felt.,2,lone,ly-trap,Look for the noun it describes.,Adverb,Students see -ly and assume adverb,Ask: how did he feel?
+096,silly,Adjective,Adjective,That was a silly joke.,Silly describes the noun joke.,2,silly,ly-trap,Look for the noun after it.,Adverb,Students see -ly and assume adverb,Ask: what kind of joke?
+097,ugly,Adjective,Adjective,An ugly stain ruined the carpet.,Ugly describes the noun stain.,2,ugly,ly-trap,Look for the noun after it.,Adverb,Students see -ly and assume adverb,Ask: what kind of stain?
+098,orderly,Adjective,Adjective,The orderly queue moved fast.,Orderly describes the noun queue.,2,order,ly-trap,Look for the noun after it.,Adverb,Students see -ly and assume adverb,Ask: what kind of queue?
+099,timely,Adjective,Adjective,The timely warning saved lives.,Timely describes the noun warning.,2,time,ly-trap,Look for the noun after it.,Adverb,Students see -ly and assume adverb,Ask: what kind of warning?
+100,monthly,Adjective,Adjective,We have a monthly meeting.,Monthly describes the noun meeting.,2,month,ly-trap,Look for the noun after it.,Adverb,Students see -ly and assume adverb,Ask: what kind of meeting?
+101,weekly,Adjective,Adjective,The weekly report is due Friday.,Weekly describes the noun report.,2,week,ly-trap,Look for the noun after it.,Adverb,Students see -ly and assume adverb,Ask: what kind of report?
+102,brotherly,Adjective,Adjective,He showed brotherly love.,Brotherly describes the noun love.,2,brother,ly-trap,Look for the noun after it.,Adverb,Students see -ly and assume adverb,Ask: what kind of love?
+103,motherly,Adjective,Adjective,Her motherly advice helped me.,Motherly describes the noun advice.,2,mother,ly-trap,Look for the noun after it.,Adverb,Students see -ly and assume adverb,Ask: what kind of advice?
+104,attract,Verb,Verb,The magnets attract each other.,Attract is an action.,2,attract,suffix,Can something do this?,Noun,It is related to attraction,Ask: what do the magnets do?
+105,attraction,Noun,Noun,The main attraction was the band.,Attraction names a thing or concept.,2,attract,suffix,Does it name a thing?,Verb,It looks related to attract,Ask: is this a thing or an action?
+106,attractive,Adjective,Adjective,She wore an attractive dress.,Attractive describes the noun dress.,2,attract,suffix,Look for the noun after it.,Adverb,It is close to attractively,Ask: what kind of dress?
+107,attractively,Adverb,Adverb,The room was decorated attractively.,Attractively tells how it was decorated.,2,attract,suffix,Look at the verb and ask how.,Adjective,It is close to attractive,Ask: how was the room decorated?
+108,create,Verb,Verb,Artists create beautiful works.,Create is an action.,2,create,suffix,Can someone do this?,Noun,It is related to creation,Ask: what do artists do?
+109,creation,Noun,Noun,The creation took months.,Creation names a thing or process.,2,create,suffix,Does it name a process?,Verb,It looks related to create,Ask: process/thing or action?
+110,creative,Adjective,Adjective,She gave a creative answer.,Creative describes the noun answer.,2,create,suffix,Look for the noun after it.,Adverb,It is close to creatively,Ask: what kind of answer?
+111,creatively,Adverb,Adverb,He solved the problem creatively.,Creatively tells how he solved it.,2,create,suffix,Look at the verb and ask how.,Adjective,It is close to creative,Ask: how did he solve it?
+112,educate,Verb,Verb,Schools educate young people.,Educate is an action.,2,education,suffix,Can someone do this?,Noun,It is related to education,Ask: what do schools do?
+113,education,Noun,Noun,Education opens doors.,Education names a concept.,2,education,suffix,Does it name a concept?,Verb,It looks related to educate,Ask: concept or action?
+114,educational,Adjective,Adjective,It was an educational video.,Educational describes the noun video.,2,education,suffix,Look for the noun after it.,Adverb,It is close to educationally,Ask: what kind of video?
+115,imagine,Verb,Verb,Imagine a world without war.,Imagine is a mental action.,2,imagination,suffix,Can someone do this in their mind?,Noun,It is related to imagination,Ask: what can someone do?
+116,imagination,Noun,Noun,Her imagination was vivid.,Imagination names a thing or concept.,2,imagination,suffix,Does it name a concept?,Verb,It looks related to imagine,Ask: concept or action?
+117,imaginative,Adjective,Adjective,He wrote an imaginative story.,Imaginative describes the noun story.,2,imagination,suffix,Look for the noun after it.,Adverb,It is close to imaginatively,Ask: what kind of story?
+118,compete,Verb,Verb,They compete for the prize.,Compete is an action.,2,competition,suffix,Can someone do this?,Noun,It is related to competition,Ask: what do they do?
+119,competition,Noun,Noun,The competition was tough.,Competition names an event or concept.,2,competition,suffix,Does it name an event?,Verb,It looks related to compete,Ask: event or action?
+120,competitive,Adjective,Adjective,She has a competitive spirit.,Competitive describes the noun spirit.,2,competition,suffix,Look for the noun after it.,Adverb,It is close to competitively,Ask: what kind of spirit?
+121,appreciate,Verb,Verb,I appreciate your help.,Appreciate is a mental action.,2,appreciation,suffix,Can someone feel this?,Noun,It is related to appreciation,Ask: what does the person do?
+122,appreciation,Noun,Noun,Appreciation makes people feel valued.,Appreciation names a feeling.,2,appreciation,suffix,Does it name a feeling?,Verb,It looks related to appreciate,Ask: feeling or action?
+123,appreciative,Adjective,Adjective,She gave an appreciative smile.,Appreciative describes the noun smile.,2,appreciation,suffix,Look for the noun after it.,Adverb,It is close to appreciatively,Ask: what kind of smile?
+124,demonstrate,Verb,Verb,The teacher will demonstrate the experiment.,Demonstrate is an action.,2,demonstration,suffix,Can someone do this?,Noun,It is related to demonstration,Ask: what will the teacher do?
+125,demonstration,Noun,Noun,The demonstration showed how it works.,Demonstration names an event.,2,demonstration,suffix,Does it name an event?,Verb,It looks related to demonstrate,Ask: event or action?
+126,demonstrative,Adjective,Adjective,He is a demonstrative person.,Demonstrative describes the noun person.,2,demonstration,suffix,Look for the noun after it.,Adverb,It is close to demonstratively,Ask: what kind of person?
+127,produce,Verb,Verb,The factory produces cars.,Produce is an action.,2,production,suffix,Can someone do this?,Noun,It is related to production,Ask: what does the factory do?
+128,production,Noun,Noun,Production will increase next month.,Production names a process.,2,production,suffix,Does it name a process?,Verb,It looks related to produce,Ask: process or action?
+129,productive,Adjective,Adjective,It was a productive day.,Productive describes the noun day.,2,production,suffix,Look for the noun after it.,Adverb,It is close to productively,Ask: what kind of day?
+130,inform,Verb,Verb,Please inform the team.,Inform is an action.,2,information,suffix,Can someone do this?,Noun,It is related to information,Ask: what should someone do?
+131,information,Noun,Noun,The information was useful.,Information names a thing or idea.,2,information,suffix,Does it name a thing?,Verb,It looks related to inform,Ask: thing or action?
+132,informative,Adjective,Adjective,The article was informative.,Informative describes the noun article.,2,information,suffix,Look for the noun after it.,Adverb,It is close to informatively,Ask: what kind of article?
+133,protect,Verb,Verb,Sunscreen protects your skin.,Protect is an action.,2,protection,suffix,Can something do this?,Noun,It is related to protection,Ask: what does sunscreen do?
+134,protection,Noun,Noun,Protection is important in the sun.,Protection names a concept.,2,protection,suffix,Does it name a concept?,Verb,It looks related to protect,Ask: concept or action?
+135,protective,Adjective,Adjective,She wore protective goggles.,Protective describes the noun goggles.,2,protection,suffix,Look for the noun after it.,Adverb,It is close to protectively,Ask: what kind of goggles?
+136,enjoy,Verb,Verb,They enjoy reading books.,Enjoy is a mental action.,2,enjoyment,suffix,Can someone do this?,Noun,It is related to enjoyment,Ask: what do they do?
+137,enjoyment,Noun,Noun,She found enjoyment in music.,Enjoyment names a feeling.,2,enjoyment,suffix,Does it name a feeling?,Verb,It looks related to enjoy,Ask: feeling or action?
+138,enjoyable,Adjective,Adjective,We had an enjoyable evening.,Enjoyable describes the noun evening.,2,enjoyment,suffix,Look for the noun after it.,Adverb,It is close to enjoyably,Ask: what kind of evening?
+139,repeat,Verb,Verb,Please repeat the question.,Repeat is an action.,2,repetition,suffix,Can someone do this?,Noun,It is related to repetition,Ask: what should someone do?
+140,repetition,Noun,Noun,Repetition helps with memory.,Repetition names a concept.,2,repetition,suffix,Does it name a concept?,Verb,It looks related to repeat,Ask: concept or action?
+141,repetitive,Adjective,Adjective,The task was repetitive.,Repetitive describes the noun task.,2,repetition,suffix,Look for the noun after it.,Adverb,It is close to repetitively,Ask: what kind of task?
+142,frequent,Adjective,Adjective,He made frequent mistakes.,Frequent describes the noun mistakes.,2,frequency,exam,Look for the noun after it.,Adverb,It is close to frequently,Ask: what kind of mistakes?
+143,frequently,Adverb,Adverb,She frequently visits her grandmother.,Frequently tells how often she visits.,2,frequency,exam,Ask how often.,Adjective,It is close to frequent,Ask: how often does she visit?
+144,frequency,Noun,Noun,The frequency of earthquakes increased.,Frequency names a concept.,2,frequency,exam,Does it name a concept?,Adjective,It is related to frequent,Ask: concept or description?
+145,essential,Adjective,Adjective,Good sleep is essential.,Essential describes the noun sleep.,2,essence,exam,Look for the noun after it.,Adverb,It is close to essentially,Ask: what kind of thing is sleep?
+146,significant,Adjective,Adjective,There was a significant change.,Significant describes the noun change.,2,significance,exam,Look for the noun after it.,Adverb,It is close to significantly,Ask: what kind of change?
+147,significance,Noun,Noun,The significance was not clear.,Significance names a concept.,2,significance,exam,Does it name a concept?,Adjective,It is related to significant,Ask: concept or description?
+148,significantly,Adverb,Adverb,Sales improved significantly.,Significantly tells how much they improved.,2,significance,exam,Ask how much.,Adjective,It is close to significant,Ask: how much did sales improve?
+149,appropriate,Adjective,Adjective,Choose an appropriate answer.,Appropriate describes the noun answer.,2,appropriate,exam,Look for the noun after it.,Verb,Students may think of to appropriate funds,Ask: what kind of answer?
+150,summarise,Verb,Verb,Summarise the main points.,Summarise is an action.,2,summary,suffix,Can someone do this?,Noun,It is related to summary,Ask: can someone do this?
+151,summary,Noun,Noun,The summary was very clear.,Summary names a thing.,2,summary,suffix,Does it name a thing?,Verb,It looks related to summarise,Ask: thing or action?
+152,symbol,Noun,Noun,The dove is a symbol of peace.,Symbol names a thing.,2,symbol,suffix,Does it name a thing?,Verb,It is related to symbolise,Ask: is this a thing?
+153,symbolise,Verb,Verb,The colours symbolise different emotions.,Symbolise is an action.,2,symbol,suffix,Can colours symbolise?,Noun,It is related to symbol,Ask: what do the colours do?
+154,symbolic,Adjective,Adjective,The gesture was purely symbolic.,Symbolic describes the noun gesture.,2,symbol,suffix,Look for the noun after it.,Adverb,It is close to symbolically,Ask: what kind of gesture?
+155,necessary,Adjective,Adjective,Water is necessary for life.,Necessary describes the noun water.,2,necessity,exam,Look for the noun after it.,Adverb,It is close to necessarily,Ask: what kind of thing is water?
+156,book,Noun,Noun,The book is on the shelf.,Book names a thing in this sentence.,3,book,exam,Does it name a thing?,Verb,Students may remember to book a seat,Ask: is this naming a thing?
+157,book,Verb,Verb,Please book a seat online.,Book is an action in this sentence.,3,book,exam,Can someone do this action?,Noun,Students may remember a book,Ask: can someone do this?
+158,play,Noun,Noun,The play starts at seven.,Play names a performance in this sentence.,3,play,exam,Does it name a thing?,Verb,Students may remember play outside,Ask: is this naming a thing?
+159,play,Verb,Verb,Children play in the park.,Play is an action in this sentence.,3,play,exam,Can someone do this action?,Noun,Students may remember a play,Ask: can someone do this?
+160,watch,Noun,Noun,My watch is broken.,Watch names a thing in this sentence.,3,watch,exam,Does it name a thing?,Verb,Students may remember watch TV,Ask: is this naming a thing?
+161,watch,Verb,Verb,Watch the clock carefully.,Watch is an action in this sentence.,3,watch,exam,Can someone do this action?,Noun,Students may remember a watch,Ask: can someone do this?
+162,walk,Noun,Noun,The walk was relaxing.,Walk names an activity in this sentence.,3,walk,exam,Does it name an activity?,Verb,Students may remember walk home,Ask: is this naming an activity?
+163,walk,Verb,Verb,They walk to school together.,Walk is an action in this sentence.,3,walk,exam,Can someone do this action?,Noun,Students may remember a walk,Ask: can someone do this?
+164,call,Noun,Noun,I missed your call.,Call names a thing in this sentence.,3,call,exam,Does it name a thing?,Verb,Students may remember call me,Ask: is this naming a thing?
+165,call,Verb,Verb,Call me after work.,Call is an action in this sentence.,3,call,exam,Can someone do this action?,Noun,Students may remember a call,Ask: can someone do this?
+166,change,Noun,Noun,The change was welcome.,Change names a concept in this sentence.,3,change,exam,Does it name a concept?,Verb,Students may remember change plans,Ask: is this naming a concept?
+167,change,Verb,Verb,Change your clothes quickly.,Change is an action in this sentence.,3,change,exam,Can someone do this action?,Noun,Students may remember a change,Ask: can someone do this?
+168,dream,Noun,Noun,Her dream came true.,Dream names an idea in this sentence.,3,dream,exam,Does it name an idea?,Verb,Students may remember dream big,Ask: is this naming an idea?
+169,dream,Verb,Verb,I dream of travelling the world.,Dream is a mental action.,3,dream,exam,Can someone do this in their mind?,Noun,Students may remember a dream,Ask: can someone do this?
+170,help,Noun,Noun,The help arrived on time.,Help names a thing or concept.,3,help,exam,Does it name a thing?,Verb,Students may remember help me,Ask: is this naming a thing?
+171,help,Verb,Verb,Help your classmates.,Help is an action.,3,help,exam,Can someone do this action?,Noun,Students may remember the help,Ask: can someone do this?
+172,hope,Noun,Noun,Hope keeps people going.,Hope names a feeling or idea.,3,hope,exam,Does it name a feeling?,Verb,Students may remember hope for,Ask: is this naming a feeling?
+173,hope,Verb,Verb,I hope you feel better.,Hope is a mental action.,3,hope,exam,Can someone do this in their mind?,Noun,Students may remember a hope,Ask: can someone do this?
+174,love,Noun,Noun,Love is a strong feeling.,Love names a feeling.,3,love,exam,Does it name a feeling?,Verb,Students may remember love someone,Ask: is this naming a feeling?
+175,love,Verb,Verb,I love reading stories.,Love is a mental action.,3,love,exam,Can someone feel this?,Noun,Students may remember a love,Ask: can someone do this?
+176,need,Noun,Noun,The need is urgent.,Need names a concept.,3,need,exam,Does it name a concept?,Verb,Students may remember need help,Ask: is this naming a concept?
+177,need,Verb,Verb,You need to study more.,Need is a state or action.,3,need,exam,Can someone need something?,Noun,Students may remember a need,Ask: can someone do this?
+178,paint,Noun,Noun,The paint is still wet.,Paint names a thing.,3,paint,exam,Does it name a thing?,Verb,Students may remember paint the wall,Ask: is this naming a thing?
+179,paint,Verb,Verb,Paint the fence green.,Paint is an action.,3,paint,exam,Can someone do this?,Noun,Students may remember wet paint,Ask: can someone do this?
+180,plan,Noun,Noun,The plan sounds good.,Plan names a thing.,3,plan,exam,Does it name a thing?,Verb,Students may remember plan ahead,Ask: is this naming a thing?
+181,plan,Verb,Verb,Plan your week carefully.,Plan is an action.,3,plan,exam,Can someone do this action?,Noun,Students may remember a plan,Ask: can someone do this?
+182,question,Noun,Noun,The question was hard.,Question names a thing.,3,question,exam,Does it name a thing?,Verb,Students may remember question the idea,Ask: is this naming a thing?
+183,question,Verb,Verb,I question that decision.,Question is a mental action.,3,question,exam,Can someone do this?,Noun,Students may remember a question,Ask: can someone do this?
+184,report,Noun,Noun,The report is due Friday.,Report names a thing.,3,report,exam,Does it name a thing?,Verb,Students may remember report to the office,Ask: is this naming a thing?
+185,report,Verb,Verb,Report any problems to me.,Report is an action.,3,report,exam,Can someone do this?,Noun,Students may remember a report,Ask: can someone do this?
+186,score,Noun,Noun,The score was close.,Score names a thing.,3,score,exam,Does it name a thing?,Verb,Students may remember score a goal,Ask: is this naming a thing?
+187,score,Verb,Verb,Score the winning point.,Score is an action.,3,score,exam,Can someone do this?,Noun,Students may remember a score,Ask: can someone do this?
+188,search,Noun,Noun,The search continued for hours.,Search names an activity.,3,search,exam,Does it name an activity?,Verb,Students may remember search for answers,Ask: is this naming an activity?
+189,search,Verb,Verb,Search for the answer online.,Search is an action.,3,search,exam,Can someone do this?,Noun,Students may remember a search,Ask: can someone do this?
+190,study,Noun,Noun,The study found new evidence.,Study names a thing or event.,3,study,exam,Does it name a thing?,Verb,Students may remember study hard,Ask: is this naming a thing?
+191,study,Verb,Verb,Study for the test tonight.,Study is an action.,3,study,exam,Can someone do this?,Noun,Students may remember a study,Ask: can someone do this?
+192,talk,Noun,Noun,The talk lasted an hour.,Talk names an event.,3,talk,exam,Does it name an event?,Verb,Students may remember talk to me,Ask: is this naming an event?
+193,talk,Verb,Verb,Talk to your partner quietly.,Talk is an action.,3,talk,exam,Can someone do this?,Noun,Students may remember a talk,Ask: can someone do this?
+194,test,Noun,Noun,The test was difficult.,Test names a thing.,3,test,exam,Does it name a thing?,Verb,Students may remember test the water,Ask: is this naming a thing?
+195,test,Verb,Verb,Test your answer before submitting.,Test is an action.,3,test,exam,Can someone do this?,Noun,Students may remember a test,Ask: can someone do this?
+196,work,Noun,Noun,The work is almost done.,Work names a concept.,3,work,exam,Does it name a concept?,Verb,Students may remember work hard,Ask: is this naming a concept?
+197,work,Verb,Verb,I work at the library.,Work is an action.,3,work,exam,Can someone do this?,Noun,Students may remember the work,Ask: can someone do this?
+198,travel,Noun,Noun,Travel broadens the mind.,Travel names a concept.,3,travel,exam,Does it name a concept?,Verb,Students may remember travel abroad,Ask: is this naming a concept?
+199,travel,Verb,Verb,I travel to school by bus.,Travel is an action.,3,travel,exam,Can someone do this?,Noun,Students may remember travel as a concept,Ask: can someone do this?
+200,rest,Noun,Noun,The rest felt good.,Rest names a state or thing.,3,rest,exam,Does it name a state?,Verb,Students may remember rest well,Ask: is this naming a state?
